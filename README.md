@@ -4,8 +4,8 @@
   <p><strong>Lightweight Windows Temporary File & Cache Maintenance Utility</strong></p>
   <p>
     <a href="./README.ar.md">العربية</a> ·
-    <a href="https://software.insight-ye.com/software/insight-cleaner">Official Product Page</a> ·
-    <a href="https://github.com/alarifi/insight-cleanner/releases">GitHub Releases</a>
+    Official Product Page ·
+    GitHub Releases
   </p>
 </div>
 
@@ -32,8 +32,8 @@ Reclaims disk space consumed by accumulated Windows temp folders, browser caches
 ## Direct Downloads & Integrity Verification
 | Edition | Download Link | File Size | SHA-256 Checksum |
 |---|---|---|---|
-| **Setup Installer** | [InsightCleaner_Setup_v1.0.0.exe](https://github.com/alarifi/insight-cleanner/releases/download/v1.0.0/InsightCleaner_Setup_v1.0.0.exe) | 4.60 MB (4,819,587 bytes) | `7a81e4ad968125072a8bb888db4a7bd9b51fbd313db1e074c05f5598f170d6fb` |
-| **Portable ZIP** | [InsightCleaner_Portable_v1.0.0.zip](https://github.com/alarifi/insight-cleanner/releases/download/v1.0.0/InsightCleaner_Portable_v1.0.0.zip) | 3.24 MB (3,394,043 bytes) | `de8e8647fffa9e29209f2dc9d780b5797ae238869e023515689aa329c00cd5c3` |
+| **Setup Installer** | InsightCleaner_Setup_v1.0.0.exe | 4.60 MB (4,819,587 bytes) | `7a81e4ad968125072a8bb888db4a7bd9b51fbd313db1e074c05f5598f170d6fb` |
+| **Portable ZIP** | InsightCleaner_Portable_v1.0.0.zip | 3.24 MB (3,394,043 bytes) | `de8e8647fffa9e29209f2dc9d780b5797ae238869e023515689aa329c00cd5c3` |
 
 > **Note:** SHA-256 verifies file integrity against corruption or tampering; it is **not** an Authenticode digital signature. Executables are currently unsigned.
 
@@ -63,5 +63,9 @@ Permanent cache deletions cannot be undone; verify selections first.
 - **Privacy:** Operates locally without uploading file lists.
 
 ## Support & Official Website
-- **Official Website:** [https://software.insight-ye.com/software/insight-cleaner](https://software.insight-ye.com/software/insight-cleaner)
-- **Issue Tracker:** [GitHub Issues](https://github.com/alarifi/insight-cleanner/issues)
+- **Official Website:** 
+- **Issue Tracker:** GitHub Issues
+
+---
+
+<div align="center"><strong>If you find this project useful, please consider starring this repository and sharing your feedback!</strong></div>
